@@ -73,7 +73,7 @@ export const PORTFOLIO_CONFIG = {
    */
   backgroundVideo: {
     src: '',
-    poster: '/images/hero-feltling-mayank.jpg',
+    poster: `${import.meta.env.BASE_URL}images/hero-feltling-mayank.jpg`,
     scrubSensitivity: 0.8,
   },
 
@@ -85,7 +85,7 @@ export const PORTFOLIO_CONFIG = {
    */
   characterAsset: {
     mode: 'backdrop',
-    src: '/images/hero-feltling-mayank.jpg',
+    src: `${import.meta.env.BASE_URL}images/hero-feltling-mayank.jpg`,
     alt: 'Feltling stop-motion wool-felt 3D character of Mayank Agarwala wearing a dark charcoal studio jacket against a glowing crimson backdrop',
   } as CharacterAssetConfig,
 
